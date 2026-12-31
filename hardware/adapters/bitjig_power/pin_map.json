@@ -1,0 +1,20 @@
+{
+"X4": "HS1",
+"X6": "HS2",
+"X40": "HS3",
+"X42": "HS4",
+"X2": "CB1",
+"X8": "CB2",
+"X24": "CB3",
+"X46": "CB4",
+"X0": "LOW1_EN",
+"X1": "LOW2_EN",
+"X26": "GATE_EN",
+"X14": "ADC_nCS",
+"X20": "ADC_SCLK",
+"X16": "ADC_DIN",
+"X18": "ADC_DOUT",
+"X30": "I2C_SCL",
+"X28": "I2C_SDA",
+"X22": "nALERT"
+}

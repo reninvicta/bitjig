@@ -1,0 +1,39 @@
+name: test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  gateware:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y verilator g++ make micropython
+      - run: make -C sim test
+      - run: micropython -X heapsize=64m test.py
+        working-directory: firmware
+  bitstream:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --break-system-packages yowasp-yosys==0.72.0.0.post1310 yowasp-nextpnr-ecp5==0.11.1.0.post826
+      - run: make PREFIX=yowasp-
+        working-directory: fpga
+      - run: python3 timing.py
+        working-directory: fpga
+      - uses: actions/upload-artifact@v4
+        with: { name: bitjig.bit, path: fpga/build/bitjig.bit }
+  app:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test
+        working-directory: app
+      - run: cargo clippy -- -D warnings
+        working-directory: app
+  driver:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y linux-headers-generic
+      - run: make KDIR=$(ls -d /usr/src/linux-headers-*-generic | sort -V | tail -1)
+        working-directory: driver

@@ -1,0 +1,16 @@
+{
+"X2": "RS232_TX",
+"X0": "RS232_RX",
+"X3": "RS232_RTS",
+"X1": "RS232_CTS",
+"X4": "RS485_RO",
+"X6": "RS485_nRE",
+"X8": "RS485_DE",
+"X10": "RS485_DI",
+"X20": "CAN_TXD",
+"X24": "CAN_RXD",
+"X18": "CAN_STB",
+"X40": "LIN_RXD",
+"X46": "LIN_TXD",
+"X44": "LIN_nSLP"
+}

@@ -1,0 +1,27 @@
+# build output
+target/
+fpga/build/
+sim/obj_*/
+sim/test_core
+sim/test_usb
+sim/usbip_server
+sim/e2e/initramfs.gz
+sim/e2e/log.txt
+bringup/build/
+__pycache__/
+# kernel module build
+driver/*.o
+driver/*.ko
+driver/*.mod
+driver/*.mod.c
+driver/.*.cmd
+driver/.tmp_versions/
+driver/Module.symvers
+driver/modules.order
+# KiCad
+*.kicad_prl
+*.lck
+*-backups/
+.history/
+fp-info-cache
+~*

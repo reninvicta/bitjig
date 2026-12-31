@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
+# Lets the user at the screen, and members of dialout (change the group to uucp on Arch), use the bitjig without root.
+# Copy to /etc/udev/rules.d/, then: sudo udevadm control --reload && sudo udevadm trigger
+SUBSYSTEM=="usbmisc", KERNEL=="bitjig[0-9]*", TAG+="uaccess", MODE="0660", GROUP="dialout"
+SUBSYSTEM=="i2c-dev", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="0001", TAG+="uaccess", MODE="0660", GROUP="dialout"
+SUBSYSTEM=="tty", KERNEL=="ttyBJ[0-9]*", TAG+="uaccess", GROUP="dialout"

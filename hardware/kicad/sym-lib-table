@@ -1,0 +1,12 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "JLC-MCP-Interface")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/JLC-MCP-Interface.kicad_sym")(options "")(descr "JLC-MCP Component Library (LCSC/EasyEDA)"))
+  (lib (name "JLC-MCP-Diodes")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/JLC-MCP-Diodes.kicad_sym")(options "")(descr "JLC-MCP Component Library (LCSC/EasyEDA)"))
+  (lib (name "bitjig")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/bitjig.kicad_sym")(options "")(descr "bitjig project symbols"))
+  (lib (name "JLC-MCP-Power")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/JLC-MCP-Power.kicad_sym")(options "")(descr "JLC-MCP Component Library (LCSC/EasyEDA)"))
+  (lib (name "JLC-MCP-Crystals")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/JLC-MCP-Crystals.kicad_sym")(options "")(descr "JLC-MCP Component Library (LCSC/EasyEDA)"))
+  (lib (name "JLC-MCP-Inductors")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/JLC-MCP-Inductors.kicad_sym")(options "")(descr "JLC-MCP Component Library (LCSC/EasyEDA)"))
+  (lib (name "JLC-MCP-ICs")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/JLC-MCP-ICs.kicad_sym")(options "")(descr "JLC-MCP Component Library (LCSC/EasyEDA)"))
+  (lib (name "JLC-MCP-Memory")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/JLC-MCP-Memory.kicad_sym")(options "")(descr "JLC-MCP Component Library (LCSC/EasyEDA)"))
+  (lib (name "JLC-MCP-Transistors")(type "KiCad")(uri "${KIPRJMOD}/libraries/symbols/JLC-MCP-Transistors.kicad_sym")(options "")(descr "JLC-MCP Component Library (LCSC/EasyEDA)"))
+)
